@@ -3,14 +3,6 @@
 > Developer | Tech Enthusiast
 
 Welcome to my digital space! I'm currently navigating my way through the world of tech, learning new concepts, and building projects to sharpen my skills. 
-
-## 👩‍💻 About Me
-
-- 📚 I'm a student actively exploring various domains of software development.
-- 🌱 Currently focusing on: **Core Fundamentals, Web Technologies, and Problem Solving**.
-- 🤔 Always open to exploring new tech stacks and tools.
-
----
 ## ⚡ Let's Connect
 
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ruc-hi21)
